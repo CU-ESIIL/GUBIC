@@ -55,7 +55,7 @@ Biological invasions are widespread in human-dominated landscapes, often resulti
 
 ## Getting Help
 
-- If you encounter any issues or have questions, please refer to the [ESIIL Support Page](https://esiil-support-page-url/) or contact the repository maintainers directly.
+- If you have questions or need help contributing, contact the repository maintainers directly.
 
 ## Customize Your Repository
 
